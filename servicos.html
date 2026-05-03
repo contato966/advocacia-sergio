@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atuação | Sérgio Henrique</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">SÉRGIO HENRIQUE</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="servicos.html">Atuação</a></li>
+                <li><a href="contato.html" class="nav-btn">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="services-section">
+        <h2 class="section-title">Especialidades Jurídicas</h2>
+        <p class="section-subtitle">Clique no card para ver os detalhes de cada área</p>
+
+        <div class="services-grid">
+            
+            <div class="flip-card" onclick="this.classList.toggle('active')">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <h3>Empresas</h3>
+                    </div>
+                    <div class="flip-card-back" style="background-image: url('foto1.jpg');">
+                        <div class="back-overlay">
+                            <h3>Direito Empresarial</h3>
+                            <ul>
+                                <li>Consultoria Preventiva</li>
+                                <li>Auditoria Trabalhista</li>
+                                <li>Defesa em Ações Judiciais</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('active')">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <h3>Sindicatos</h3>
+                    </div>
+                    <div class="flip-card-back" style="background-image: url('foto2.jpg');">
+                        <div class="back-overlay">
+                            <h3>Relações Sindicais</h3>
+                            <ul>
+                                <li>Negociações Coletivas</li>
+                                <li>Dissídios de Categoria</li>
+                                <li>Assessoria em Assembleias</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('active')">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <h3>Contratos</h3>
+                    </div>
+                    <div class="flip-card-back" style="background-image: url('foto3.jpg');">
+                        <div class="back-overlay">
+                            <h3>Instrumentos Técnicos</h3>
+                            <ul>
+                                <li>Elaboração de Acordos</li>
+                                <li>Compliance Contratual</li>
+                                <li>Análise de Riscos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('active')">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <h3>Contencioso</h3>
+                    </div>
+                    <div class="flip-card-back" style="background-image: url('foto4.jpg');">
+                        <div class="back-overlay">
+                            <h3>Ações Estratégicas</h3>
+                            <ul>
+                                <li>Tribunais Superiores</li>
+                                <li>Recursos de Alta Complexidade</li>
+                                <li>sustentação Oral</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="floating-contact">
+        <a href="https://wa.me/5531995029323" target="_blank" class="float-btn whatsapp">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA">
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

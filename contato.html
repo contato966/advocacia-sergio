@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Sérgio Henrique</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar navbar-dark">
+        <div class="logo">SÉRGIO HENRIQUE</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="servicos.html">Atuação</a></li>
+                <li><a href="contato.html" class="nav-btn">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <div class="contact-container glass-card">
+            <div class="contact-photo-area">
+                <img src="foto4.jpg" alt="Sérgio Henrique" class="contact-photo-full">
+            </div>
+            
+            <div class="contact-form-area">
+                <h2 class="form-title">Fale Conosco</h2>
+                <p style="color: var(--cyan); margin-bottom: 20px; font-size: 0.8rem; letter-spacing: 1px;">RESPOSTA EM ATÉ 24 HORAS ÚTEIS</p>
+                
+                <form action="https://formspree.io/f/sergiohenriqueali@gmail.com" method="POST">
+                    <input type="text" name="nome" placeholder="Nome Completo" required>
+                    <input type="email" name="email" placeholder="E-mail Corporativo" required>
+                    <input type="text" name="assunto" placeholder="Assunto (Empresa / Sindicato)">
+                    <textarea name="mensagem" placeholder="Como podemos ajudar na sua demanda jurídica?" rows="5" required></textarea>
+                    
+                    <button type="submit" class="btn-glow">ENVIAR AGORA</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div class="floating-contact">
+        <a href="https://wa.me/5531995029323" target="_blank" class="float-btn whatsapp">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA">
+        </a>
+        <a href="mailto:sergiohenriqueali@gmail.com" class="float-btn email">✉</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
